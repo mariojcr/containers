@@ -7,8 +7,8 @@ FROM debian:13-slim
 # here and the workflow reads the image tag from it. The checksum is the one
 # GloriousEggroll publishes next to the tarball, written by scripts/pin-proton.sh
 # when the version moves.
-ARG PROTON_VERSION=11-11
-ARG PROTON_SHA512=45721a7b625b2404d8896bb5e2a8b87fc9623a394873a6dd6b900c839681d5c01ec694ca00d003fc9c733c5f6c5648af8171985656f9fa47e20999fbebdbe235
+ARG PROTON_VERSION=11-15
+ARG PROTON_SHA512=25cd6e922b08d34d351a8bf4df86b6fe61ccc0e39f6744705b674962e8bc07e3aaad35782bb1296c5110aa8dc1318458f32337aa955212cffdac4abd17ac149f
 
 # DepotDownloader (SteamRE) installs and updates the game. It replaces
 # steamcmd, which could report success without updating, needed the installed
