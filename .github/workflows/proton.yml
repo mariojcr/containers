@@ -50,6 +50,12 @@ jobs:
           context: ./${{ env.APP }}/
           # on a pull request we only check that it builds
           push: ${{ github.event_name != 'pull_request' }}
+          # One plain manifest, no attestations. With them the tag points to an
+          # index whose image and attestation are untagged, so the clean-up
+          # below deletes them and the tag cannot be pulled ("manifest
+          # unknown").
+          provenance: false
+          sbom: false
           build-args: |
             PROTON_VERSION=${{ steps.meta.outputs.version }}
           tags: |
