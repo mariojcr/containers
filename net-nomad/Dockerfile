@@ -2,7 +2,7 @@
 # SPDX-License-Identifier: Apache-2.0
 # Network sidecar for Nomad tasks: it sets up the firewall in the allocation's
 # network namespace and, on request, keeps a port open through NAT-PMP.
-FROM alpine:3.24
+FROM alpine:3.25
 
 RUN apk add --no-cache iptables nftables iproute2 libnatpmp
 
